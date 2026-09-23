@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://atteicv.cn/sitemap.xml
